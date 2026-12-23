@@ -1,0 +1,13 @@
+.DS_Store
+.claude/
+.venv/
+__pycache__/
+.pytest_cache/
+# 個人の映った動画と作業ファイルはリポジトリに入れない
+data/
+.data.lock
+*.part
+*.mp4
+*.mov
+# 初回起動時に自動取得する
+models/
